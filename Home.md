@@ -1,3 +1,9 @@
+Build docker:
+
+```
+docker build -t ingvord/beamtimedb-utils .
+```
+
 Trim .txt to .json
 
 ```
