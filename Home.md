@@ -10,6 +10,12 @@ Push docker:
 docker push ingvord/beamtimedb-utils:latest
 ```
 
+Pull docker:
+
+```
+docker pull ingvord/beamtimedb-utils:latest
+```
+
 Run docker:
 
 ```
