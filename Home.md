@@ -10,6 +10,12 @@ Push docker:
 docker push ingvord/beamtimedb-utils:latest
 ```
 
+Run docker:
+
+```
+docker run --env-file .beamtimedb-utils.env -v /asap3/petra3/gpfs:/gpfs -it ingvord/beamtimedb-utils:latest /bin/bash
+```
+
 Trim .txt to .json
 
 ```
