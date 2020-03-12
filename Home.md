@@ -1,3 +1,9 @@
+Mount gpfs-core
+
+```
+mount -o nfsvers=4.0,sec=krb5,hard asap3.desy.de:/asap3/petra3/gpfs /asap3/petra3/gpfs
+```
+
 Build docker:
 
 ```
