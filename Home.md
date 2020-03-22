@@ -1,3 +1,9 @@
+Rebuild node-hdf5:
+
+```
+node-gyp rebuild --debug --hdf5_home_linux=/usr/lib/x86_64-linux-gnu/hdf5/serial
+```
+
 Run mongodb:
 
 ```
