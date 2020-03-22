@@ -1,3 +1,9 @@
+Run mongodb:
+
+```
+docker run -p 27017:27017 --rm --name mongodb -d mongo
+```
+
 Mount gpfs-core
 
 ```
