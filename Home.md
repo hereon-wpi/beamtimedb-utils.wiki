@@ -45,3 +45,9 @@ Run import
 ```
 node /usr/src/app/js/import_beamtime.js --doorBeamtimeJson beamtime-metadata-11008939.json
 ```
+
+Run walk gpfs
+
+```
+node /usr/src/app/js/walk_gpfs.js --gpfsBeamtimeDataRoot=/gpfs/p05/2019
+```
