@@ -57,3 +57,9 @@ Run walk gpfs
 ```
 node /usr/src/app/js/walk_gpfs.js --gpfsBeamtimeDataRoot=/gpfs/p05/2019
 ```
+
+Run walk gpfs detached:
+
+```
+docker run --env-file .beamtimedb-utils.env -v /asap3/petra3/gpfs:/gpfs -d ingvord/beamtimedb-utils:latest /usr/local/bin/node /usr/src/app/js/walk_gpfs.js --gpfsBeamtimeDataRoot=/gpfs/p05/2019
+```
